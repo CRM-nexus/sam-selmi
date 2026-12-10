@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sam Selmi — Full-Stack &amp; AI Systems Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #141C33;
+  --navy-card: #1C2644;
+  --cream: #F0ECE3;
+  --cream-card: #E6E0D4;
+  --warm: #E2DCD0;
+  --muted-dark: #93A0B4;
+  --ink: #1A2030;
+  --muted-light: #525B6A;
+  --gold: #C8A870;
+  --gold-dark: #96753B;
+  --border-dark: #2B3958;
+  --border-light: #CBC4B4;
+  --serif: 'Source Serif 4', Georgia, serif;
+  --sans: 'DM Sans', system-ui, sans-serif;
+  --mono: 'IBM Plex Mono', monospace;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: var(--sans);
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.6;
+}
+a { color: inherit; }
+
+/* HERO */
+.hero {
+  background-color: var(--navy);
+  background-image:
+    linear-gradient(to right, rgba(200,168,112,0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(200,168,112,0.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+  color: var(--warm);
+  padding: 36px 24px 72px;
+}
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-dark);
+  padding-bottom: 16px;
+  margin-bottom: 56px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-dark);
+}
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+.kicker::before {
+  content: "";
+  width: 32px;
+  height: 1.5px;
+  background: currentColor;
+}
+h1 {
+  font-family: var(--serif);
+  font-size: clamp(40px, 6vw, 68px);
+  font-weight: 600;
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  margin: 0 0 20px;
+}
+h1 em { font-style: italic; color: var(--gold); }
+.lead {
+  font-size: 19px;
+  color: var(--muted-dark);
+  max-width: 760px;
+  margin: 0 0 32px;
+}
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 13px 22px;
+  border: 1px solid var(--gold);
+  transition: background 0.15s;
+}
+.btn-primary {
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 600;
+}
+.btn-primary:hover { background: #d6b984; }
+.btn-outline {
+  color: var(--gold);
+}
+.btn-outline:hover { background: rgba(200,168,112,0.12); }
+
+/* STATS STRIP */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  margin-top: 52px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border-dark);
+}
+.stat-n {
+  font-family: var(--serif);
+  font-size: 40px;
+  font-weight: 600;
+  color: var(--gold);
+  line-height: 1;
+}
+.stat-l {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-dark);
+  margin-top: 8px;
+}
+
+/* SECTION */
+section {
+  padding: 68px 24px;
+}
+.sec-head {
+  margin-bottom: 36px;
+}
+.sec-head .kicker { color: var(--gold-dark); }
+h2 {
+  font-family: var(--serif);
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 600;
+  line-height: 1.14;
+  margin: 0;
+}
+h2 em { font-style: italic; color: var(--gold-dark); }
+
+/* PROJECT GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+.card {
+  background: var(--cream-card);
+  border: 1px solid var(--border-light);
+  border-top: 2px solid var(--gold-dark);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.card-tag {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  margin-bottom: 10px;
+}
+.card h3 {
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 600;
+  margin: 0 0 10px;
+  line-height: 1.22;
+}
+.card p {
+  font-size: 15px;
+  color: var(--muted-light);
+  margin: 0 0 18px;
+}
+.stack {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: #3f4858;
+  border-top: 1px solid var(--border-light);
+  padding-top: 12px;
+}
+
+/* ENGAGEMENT BAND */
+.band-dark {
+  background: var(--navy);
+  color: var(--warm);
+}
+.band-dark .kicker { color: var(--gold); }
+.band-dark h2 em { color: var(--gold); }
+.offer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+.offer {
+  background: var(--navy-card);
+  border: 1px solid var(--border-dark);
+  border-top: 2px solid var(--gold);
+  padding: 26px;
+}
+.offer h3 {
+  font-family: var(--serif);
+  font-size: 23px;
+  margin: 0 0 8px;
+}
+.offer .price {
+  font-family: var(--serif);
+  font-size: 32px;
+  color: var(--gold);
+  margin: 8px 0 12px;
+}
+.offer p {
+  font-size: 15px;
+  color: var(--muted-dark);
+  margin: 0;
+}
+
+footer {
+  background: #0e1424;
+  color: var(--muted-dark);
+  padding: 28px 24px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <span>SAM SELMI · ENGINEER &amp; FOUNDER</span>
+      <span>ALMATY (UTC+5 · 1 HR FROM DUBAI)</span>
+    </div>
+    <div class="kicker">FULL-STACK · AI AGENTS · PRODUCTION INFRASTRUCTURE</div>
+    <h1>I solo-ship production<br><em>AI &amp; full-stack systems.</em></h1>
+    <p class="lead">
+      End-to-end engineering across React, TypeScript, PostgreSQL/Supabase, Python, WebRTC, WhatsApp AI agents, and serverless GPUs. Available for GCC &amp; international fixed-price builds, AI integrations, and white-label pilots.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:nexora@nexusai.tech">Email: nexora@nexusai.tech</a>
+      <a class="btn btn-outline" href="https://wa.me/77085195860" target="_blank" rel="noopener">WhatsApp +7 708 519 5860</a>
+      <a class="btn btn-outline" href="https://www.youtube.com/watch?v=a2jBoyA3Vh4" target="_blank" rel="noopener">Watch 3-Min Demo</a>
+    </div>
+    <div class="stats">
+      <div><div class="stat-n">6+</div><div class="stat-l">Full-Stack Systems Shipped</div></div>
+      <div><div class="stat-n">38 / 23</div><div class="stat-l">RLS Tables / Edge Functions (Nexora)</div></div>
+      <div><div class="stat-n">&lt;1s</div><div class="stat-l">Live Voice-Note Transcription</div></div>
+      <div><div class="stat-n">UTC+5</div><div class="stat-l">Dubai / UAE Timezone Overlap</div></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">SELECTED SHIPPED WORK</div>
+      <h2>Real codebases, <em>not mockups.</em></h2>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <div class="card-tag">01 · MULTI-TENANT ERP + AI AGENT</div>
+          <h3>Nexora AI</h3>
+          <p>Production clinic ERP &amp; 24/7 multilingual WhatsApp AI receptionist. Transcribes voice notes via Whisper, locks doctor slots against double-booking, supports instant staff takeover, and runs BYOK multi-LLM failover.</p>
+        </div>
+        <div class="stack">React 18 · TypeScript · Supabase · 38 RLS Tables · 23 Edge Functions · Green API</div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-tag">02 · AUTONOMOUS OUTBOUND ENGINE</div>
+          <h3>nexus-os</h3>
+          <p>24/7 B2B lead-discovery, verification, paced WhatsApp &amp; email follow-up, and dead-lead reactivation stack with a live operations dashboard and hands-off reply routing.</p>
+        </div>
+        <div class="stack">Python · WAHA on Modal · SQLite · FastAPI · Automated Cadences</div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-tag">03 · SERVERLESS GPU &amp; 3D AI</div>
+          <h3>Closet / FormFit AI Studio</h3>
+          <p>AI virtual try-on and 3D body-twin pipeline powered by FLUX.1-Kontext running on serverless L40S GPUs (scales to $0 when idle), plus garment extraction and fitting workflows.</p>
+        </div>
+        <div class="stack">Modal L40S GPU · FLUX.1-Kontext · Python · 3D Avatar Pipeline · React</div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-tag">04 · TWO-SIDED MARKETPLACE + WEBRTC</div>
+          <h3>EcoNanny KZ</h3>
+          <p>24-page parent, nanny &amp; specialist marketplace with custom peer-to-peer WebRTC video calling, phone OTP verification, Admin TOTP 2FA, interactive Leaflet maps, bookings, and payments.</p>
+        </div>
+        <div class="stack">React · Custom WebRTC (RTCPeerConnection) · Phone OTP · Admin TOTP · Leaflet</div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-tag">05 · MULTI-COMPANY MESSAGING SAAS</div>
+          <h3>Owlwin Connect</h3>
+          <p>B2B multi-tenant messaging campaign &amp; live inbox platform with contact uploads, message templates, real-time campaign monitoring, per-company rate tables, cost analytics, and Stripe billing.</p>
+        </div>
+        <div class="stack">React · Stripe Billing · Multi-Tenant Inbox · Campaign Engine</div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-tag">06 · REAL-TIME VOICE &amp; SEARCH INFRA</div>
+          <h3>Sharp Search v2 &amp; Voice AI Tools</h3>
+          <p>Serverless web/social/contact intelligence API on Modal, Twilio AI clinic voice agents, WhatsApp voice bridges, and low-latency Windows WASAPI + Whisper real-time call assistants.</p>
+        </div>
+        <div class="stack">Modal Serverless · Twilio · Groq Whisper · Python · REST APIs</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band-dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">HOW WE CAN WORK TOGETHER</div>
+      <h2>Fast execution, <em>clear scope.</em></h2>
+    </div>
+    <div class="offer-grid">
+      <div class="offer">
+        <h3>Fixed-Price AI / ERP Build</h3>
+        <div class="price">$2,500–$4,000</div>
+        <p>2–3 week fixed-scope integration: WhatsApp AI booking, queue/CRM integration, or custom React/Supabase/Python module.</p>
+      </div>
+      <div class="offer">
+        <h3>Senior Contract Retainer</h3>
+        <div class="price">$3,000–$4,500/mo</div>
+        <p>Dedicated overflow full-stack &amp; AI engineering for Dubai, UK, and international software teams. Immediate start, UTC+5 overlap.</p>
+      </div>
+      <div class="offer">
+        <h3>White-Label Agency Pilot</h3>
+        <div class="price">$400 flat</div>
+        <p>30-day live deployment of Nexora WhatsApp AI Receptionist on 1 clinic number so your agency can prove booked-patient ROI.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>SAM SELMI · NEXORA AI · ALMATY, KAZAKHSTAN</span>
+    <span>NEXORA@NEXUSAI.TECH · +7 708 519 5860</span>
+  </div>
+</footer>
+
+</body>
+</html>
