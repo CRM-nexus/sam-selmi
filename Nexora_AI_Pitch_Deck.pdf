@@ -1,0 +1,94 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R] /Count 4 >> endobj
+3 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+5 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >> endobj
+6 0 obj << /Length 908 >> stream
+BT
+/F2 22 Tf 50 740 Td (NEXORA AI, INC.) Tj -50 -740 Td
+/F2 13 Tf 50 711 Td (Arabic & English 24/7 AI Voice & WhatsApp Operating System for Clinics) Tj -50 -711 Td
+/F1 11 Tf 50 691 Td (Startup Qatar Investment Program ? START Track \\(MVP / Pre-Seed\\)) Tj -50 -691 Td
+/F1 11 Tf 50 654 Td (Founder: Selmi Mohammed Salah \\(Native Arabic, Fluent English & French\\)) Tj -50 -654 Td
+/F1 11 Tf 50 636 Td (Entity: Nexora AI, Inc. \\(US Delaware C-Corp ? ready to establish Qatar HQ\\)) Tj -50 -636 Td
+/F1 11 Tf 50 618 Td (Website: https://www.nexusai.tech/) Tj -50 -618 Td
+/F1 10 Tf 50 600 Td (Live Voice AI Demo: https://creatsong2024ai--twilio-clinic-voice-agent-web.us-east.modal.run) Tj -50 -600 Td
+/F1 10 Tf 50 583 Td (Open-Source Repos: github.com/CRM-nexus/twilio-clinic-voice-agent) Tj -50 -583 Td
+/F1 10 Tf 50 566 Td (                   github.com/CRM-nexus/open-whatsapp-voice-bridge) Tj -50 -566 Td
+ET
+endstream endobj
+7 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >> endobj
+8 0 obj << /Length 1606 >> stream
+BT
+/F2 16 Tf 50 740 Td (1. THE PROBLEM) Tj -50 -740 Td
+/F1 11 Tf 50 717 Td (Private dental and medical clinics across Qatar and the GCC lose 20-35% of patient) Tj -50 -717 Td
+/F1 11 Tf 50 699 Td (inquiries to missed after-hours phone calls, slow WhatsApp replies, and front-desk overload.) Tj -50 -699 Td
+/F1 11 Tf 50 666 Td (- Patients in Qatar communicate in Arabic and English across both Phone and WhatsApp.) Tj -50 -666 Td
+/F1 11 Tf 50 648 Td (- Western SaaS voice tools \\(Vapi, Bland, Retell\\) poorly handle Gulf/Levantine/Maghrebi Arabic) Tj -50 -648 Td
+/F1 11 Tf 50 630 Td (  and store sensitive patient audio on US cloud servers.) Tj -50 -630 Td
+/F1 11 Tf 50 612 Td (- Legacy clinic ERPs lack real-time AI voice booking, WhatsApp triage, and billing leak detection.) Tj -50 -612 Td
+/F2 16 Tf 50 577 Td (2. THE SOLUTION ? NEXUS AI CLINIC OS) Tj -50 -577 Td
+/F1 11 Tf 50 554 Td (- 24/7 Multilingual AI Voice & WhatsApp Receptionist \\(Arabic, English, French, Russian\\):) Tj -50 -554 Td
+/F1 11 Tf 50 536 Td (  Answers real phone calls & WhatsApp chats, handles live interruptions, checks real) Tj -50 -536 Td
+/F1 11 Tf 50 518 Td (  chair availability, books/cancels appointments, and flags dental emergencies immediately.) Tj -50 -518 Td
+/F1 11 Tf 50 500 Td (- DentalCore Clinic ERP: Interactive 32-tooth 3D odontogram, multi-branch calendar,) Tj -50 -500 Td
+/F1 11 Tf 50 482 Td (  patient photo gallery, waitlist matching, and billing/revenue audit.) Tj -50 -482 Td
+/F1 11 Tf 50 464 Td (- Local-First / Sovereign Deployment Option: Deployable on Qatar-hosted cloud or on-prem.) Tj -50 -464 Td
+ET
+endstream endobj
+9 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >> endobj
+10 0 obj << /Length 1756 >> stream
+BT
+/F2 16 Tf 50 740 Td (3. WORKING MVP & PROOF OF EXECUTION) Tj -50 -740 Td
+/F1 11 Tf 50 717 Td (- Live Twilio ConversationRelay Voice AI Hotline deployed on Modal \\(real-time tool calling,) Tj -50 -717 Td
+/F1 11 Tf 50 699 Td (  barge-in interruption handling, SQLite calendar, instant WhatsApp/SMS confirmation\\).) Tj -50 -699 Td
+/F1 11 Tf 50 681 Td (- Open WhatsApp Voice Bridge \\(MIT\\): Self-hosted full-duplex audio + SQLite memory + zero-code UI.) Tj -50 -681 Td
+/F1 11 Tf 50 663 Td (- DentalCore ERP MVP: Built with React, 3D odontogram, multi-branch calendar, & i18n.) Tj -50 -663 Td
+/F2 11 Tf 50 645 Td (- Founder Track Record in Production:) Tj -50 -645 Td
+/F1 11 Tf 50 627 Td (  * EcoNanny \\(Lead Developer\\): Live two-sided marketplace with 65 parents & 22 nannies.) Tj -50 -627 Td
+/F1 11 Tf 50 609 Td (  * OwlWin Connect \\(Creator\\): Live WhatsApp lead automation actively bringing students to a school.) Tj -50 -609 Td
+/F2 16 Tf 50 574 Td (4. BUSINESS MODEL & UNIT ECONOMICS) Tj -50 -574 Td
+/F1 11 Tf 50 551 Td (- B2B SaaS Subscription \\(14-day free pilot, zero setup friction\\):) Tj -50 -551 Td
+/F1 11 Tf 50 533 Td (  * Basic \\(/mo\\): 1 branch, 24/7 WhatsApp AI receptionist, booking calendar) Tj -50 -533 Td
+/F1 11 Tf 50 515 Td (  * Pro \\(/mo ? Core Tier\\): 3 branches, Voice + WhatsApp AI, 3D dental chart, billing audit) Tj -50 -515 Td
+/F1 11 Tf 50 497 Td (  * Premium \\(/mo\\): Up to 10 branches, unlimited voice/WhatsApp AI, multi-branch analytics) Tj -50 -497 Td
+/F1 11 Tf 50 479 Td (- Gross Margin: ~80%+ \\(low-cost Groq/open-weight inference + sovereign hosting\\).) Tj -50 -479 Td
+/F1 11 Tf 50 461 Td (- Target GCC Market: 12,000+ private dental & outpatient clinics across Qatar, UAE, KSA, Kuwait.) Tj -50 -461 Td
+ET
+endstream endobj
+11 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >> endobj
+12 0 obj << /Length 1365 >> stream
+BT
+/F2 16 Tf 50 740 Td (5. WHY QATAR & 6-MONTH MILESTONES) Tj -50 -740 Td
+/F1 11 Tf 50 717 Td (Qatar is the ideal GCC launchpad for Arabic-first HealthTech AI:) Tj -50 -717 Td
+/F1 11 Tf 50 699 Td (- High concentration of premium private dental/medical clinics in Doha with high ARPU.) Tj -50 -699 Td
+/F1 11 Tf 50 681 Td (- Strong national AI & digital health mandate \\(Qatar National Vision 2030 / TASMU\\).) Tj -50 -681 Td
+/F1 11 Tf 50 663 Td (- Founder is a native Arabic speaker \\(also fluent in English & French\\) committing full-time) Tj -50 -663 Td
+/F1 11 Tf 50 645 Td (  to relocate to Doha, register a Qatar entity \\(QFC/QSTP\\), and hire local Arabic AI & sales talent.) Tj -50 -645 Td
+/F2 11 Tf 50 612 Td (6-Month Post-Funding Milestones \\(Ask: ,000 START Track\\):) Tj -50 -612 Td
+/F1 11 Tf 50 594 Td (- Months 1-2: Establish Doha HQ, hire 1 Arabic/English sales lead + 1 backend engineer,) Tj -50 -594 Td
+/F1 11 Tf 50 576 Td (  deploy Qatar-compliant Arabic/English voice & WhatsApp hosting.) Tj -50 -576 Td
+/F1 11 Tf 50 558 Td (- Months 3-4: Launch 15 free clinic pilots in Doha; fine-tune Gulf Arabic dental vocabulary.) Tj -50 -558 Td
+/F1 11 Tf 50 540 Td (- Months 5-6: Convert 10+ Doha clinics to paid Pro/Premium plans \\(,800-,000 MRR\\)) Tj -50 -540 Td
+/F1 11 Tf 50 522 Td (  and prepare GCC expansion into Riyadh & Dubai.) Tj -50 -522 Td
+ET
+endstream endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000134 00000 n 
+0000000204 00000 n 
+0000000279 00000 n 
+0000000415 00000 n 
+0000001374 00000 n 
+0000001510 00000 n 
+0000003168 00000 n 
+0000003305 00000 n 
+0000005114 00000 n 
+0000005252 00000 n 
+trailer << /Size 13 /Root 1 0 R >>
+startxref
+6670
+%%EOF
